@@ -24,9 +24,10 @@ html, body, .stApp {
 /* Navbar */
 .navbar-custom {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 1rem;
+    gap: 0.75rem 1rem;
     padding: 0.75rem 1.5rem;
     min-height: 76px;
     background-color: var(--surface);
@@ -39,7 +40,8 @@ html, body, .stApp {
 .brand-wrapper {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
+    min-width: 0;
 }
 
 .brand-logo {
@@ -72,6 +74,31 @@ html, body, .stApp {
     border-radius: 999px;
     border: 1px solid var(--blue-mid);
     white-space: nowrap;
+    max-width: 100%;
+}
+
+@media (max-width: 640px) {
+    .navbar-custom {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0.85rem 1rem;
+        gap: 0.65rem;
+    }
+
+    .brand-logo {
+        height: 48px !important;
+        max-height: 48px !important;
+    }
+
+    .brand-text {
+        font-size: 1.2rem;
+    }
+
+    .nav-badge {
+        white-space: normal;
+        font-size: 0.78rem;
+        line-height: 1.3;
+    }
 }
 
 /* Hero Section */
