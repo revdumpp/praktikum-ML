@@ -4,6 +4,9 @@ from pathlib import Path
 import joblib
 import pandas as pd
 import streamlit as st
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "models" / "paket_model_diabetes.joblib"
+paket = joblib.load(MODEL_PATH)
 
 st.set_page_config(
     page_title="DbScan - Diabetes Scanner",
