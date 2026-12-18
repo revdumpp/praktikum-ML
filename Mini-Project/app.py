@@ -6,17 +6,17 @@ import pandas as pd
 import streamlit as st
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "models" / "paket_model_diabetes.joblib"
-paket = joblib.load(MODEL_PATH)
+
 
 st.set_page_config(
     page_title="DbScan - Diabetes Scanner",
-    page_icon= Path("assets/Gemini_Generated_Image_5max5v5max5v5max.png"),
+    page_icon= str(BASE_DIR / "assets/Gemini_Generated_Image_5max5v5max5v5max.png"),
     layout="wide",
 )
 
 
 def load_css():
-  css_file = Path("assets/style.css")
+  css_file = BASE_DIR / "assets/style.css"
   if css_file.exists():
     st.markdown(
         f"<style>{css_file.read_text(encoding='utf-8')}</style>",
@@ -25,7 +25,7 @@ def load_css():
 
 
 def get_logo_base64():
-  logo_path = Path("assets/Gemini_Generated_Image_5max5v5max5v5max.png")
+  logo_path = BASE_DIR / "assets/Gemini_Generated_Image_5max5v5max5v5max.png"
   if logo_path.exists():
     return base64.b64encode(logo_path.read_bytes()).decode("utf-8")
   return None
@@ -36,7 +36,7 @@ load_css()
 
 @st.cache_resource
 def muat_paket_model():
-  path = Path("models/paket_model_diabetes.joblib")
+  return joblib.load(MODEL_PATH)
   return joblib.load(path)
 
 
