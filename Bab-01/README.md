@@ -3,13 +3,23 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/revdumpp/praktikum-ML/blob/main/Bab-01/Bab_1_Konsep_Dasar.ipynb)
 
 ## Deskripsi
-Folder ini berisi praktikum Bab 1 Mata Kuliah Machine Learning mengenai alur kerja ML *end-to-end* paling dasar menggunakan Python di Google Colab. Fokusnya adalah mengenalkan siklus pemuatan data, eksplorasi awal, *train-test split*, pelatihan, evaluasi, dan visualisasi memakai dataset **Iris** dari Scikit-learn serta model **K-Nearest Neighbors (KNN)** (`n_neighbors=3`) sebelum masuk ke detail *preprocessing*, *tuning*, dan mekanisme KNN di bab berikutnya.
+Praktikum ini memperkenalkan alur kerja *machine learning* *end-to-end* paling dasar menggunakan Python di Google Colab, mulai dari pemuatan data, *preprocessing* awal, pelatihan, evaluasi, hingga visualisasi. Contoh kasus memakai dataset **Iris** (Scikit-learn) dan model **K-Nearest Neighbors (KNN)** (`n_neighbors=3`) sebagai dasar sebelum masuk ke detail *tuning* dan mekanisme KNN di bab berikutnya.
 
-## Ringkasan Alur & Materi
-* **Data & Eksplorasi:** memuat `pandas`, `numpy`, `matplotlib`, dan `scikit-learn`, mengambil dataset Iris (`load_iris()`), lalu memisahkan fitur (X) dan label (y) antar 3 kelas spesies.
-* **Latih & Evaluasi:** membagi data latih/uji, melatih `KNeighborsClassifier`, menghitung `accuracy_score`, dan memvisualisasikan *scatter plot* panjang–lebar petal.
-* **Interpretasi Hasil:** kelompok spesies cukup terpisah pada fitur petal sehingga KNN sederhana umumnya mencapai akurasi >90%, sekaligus menjadi pola dasar untuk bab-bab lanjutan.
+## Materi yang Dipelajari
+* **Persiapan & Data:** impor library, pemuatan dataset Iris ke DataFrame, dan pemisahan fitur (X) serta label (y).
+* **Pelatihan & Evaluasi:** *train-test split*, pelatihan `KNeighborsClassifier`, dan perhitungan `accuracy_score`.
+* **Visualisasi:** *scatter plot* sebaran panjang dan lebar petal antar kelas spesies.
 
-## Tools & Capaian
-* **Tools:** Python, Google Colab / Jupyter Notebook, Pandas, NumPy, Matplotlib, Scikit-learn.
-* **Capaian:** memahami alur dasar ML, *splitting* dan evaluasi klasifikasi sederhana, serta membaca pola sebaran fitur.
+## Alur Praktikum
+`1.1` Persiapan Library → `1.2` Import Dataset Iris → `1.3` Preprocessing Awal → `1.4` Training KNN → `1.5` Evaluasi → `1.6` Visualisasi.
+
+## Interpretasi Hasil
+Ketiga kelas bunga iris membentuk kelompok yang cukup terpisah pada fitur panjang dan lebar petal, sehingga model KNN sederhana umumnya memperoleh akurasi di atas 90% sekaligus menegaskan pola dasar alur ML untuk bab lanjutan.
+
+## Tools
+Python, Google Colab / Jupyter Notebook, Pandas, NumPy, Matplotlib, Scikit-learn.
+
+## Tujuan Pembelajaran
+* Memahami alur dasar *machine learning* serta memuat dan membagi data latih/uji.
+* Melatih dan mengevaluasi klasifikasi sederhana menggunakan KNN.
+* Membaca pola pemisahan kelas dari visualisasi fitur.
