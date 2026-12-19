@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/revdumpp/praktikum-ML/blob/main/Mini-Project/notebooks/eksperimenDiabetes.ipynb)
 [![Laporan PDF](https://img.shields.io/badge/Laporan-PDF-red?logo=adobeacrobatreader&logoColor=white)](Laporan%20Mini%20Project.pdf)
-[![Web App](https://img.shields.io/badge/Web%20App-Prediksi%20Diabetes-2ea44f?logo=streamlit&logoColor=white)]((https://dbscan-diabetes.streamlit.app/))
+[![Web App](https://img.shields.io/badge/Web%20App-Prediksi%20Diabetes-2ea44f?logo=streamlit&logoColor=white)](https://dbscan-diabetes.streamlit.app/)
 
 ## Deskripsi
 Proyek akhir praktikum ini membangun alur *machine learning* end-to-end untuk prediksi diabetes berbasis input numerik—mulai dari eksplorasi data, prapemrosesan, perbandingan minimal tiga algoritma yang di-*tuning*, evaluasi performa, hingga antarmuka web interaktif.
