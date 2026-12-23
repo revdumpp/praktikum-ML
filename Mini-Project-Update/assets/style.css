@@ -107,6 +107,10 @@
   font-weight: 700;
 }
 
+.stApp .mx-nav {
+  margin-bottom: 20px !important;
+}
+
 /* ========== Hero ========== */
 .mc-hero {
   background: linear-gradient(135deg, #f4fbfc, #e4f4f6);
