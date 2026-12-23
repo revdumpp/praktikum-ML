@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/revdumpp/praktikum-ML/blob/main/Mini-Project-Update/notebooks/eksperimenDepresi.ipynb)
 [![Laporan PDF](https://img.shields.io/badge/Laporan-PDF-red?logo=adobeacrobatreader&logoColor=white)](Laporan%20Mini%20Project.pdf)
-[![Web App](https://img.shields.io/badge/Web%20App-MINDX-2ea44f?logo=streamlit&logoColor=white)](https://mindx-depresi.streamlit.app/)
+[![Web App](https://img.shields.io/badge/Web%20App-MindX-2ea44f?logo=streamlit&logoColor=white)](https://mindx-depresi.streamlit.app/)
 
 ## Deskripsi
 Proyek akhir praktikum **MINDX (Depression Scanner)** membangun alur *machine learning* end-to-end untuk skrining awal risiko depresi mahasiswa berbasis 10 parameter akademik, gaya hidup, dan kebiasaan harian—mulai dari eksplorasi data, rekayasa fitur bebas *leakage* (`fe_sleep_hours`, `fe_total_stress`, rasio tidur, dan *flag* biner), komparasi serta *tuning* model dengan seleksi terbaik **SVM (RBF)**, hingga antarmuka web Streamlit dua tab (`Prediksi Risiko` dan `Info Data & Alur Model`).
