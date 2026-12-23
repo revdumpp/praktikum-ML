@@ -13,8 +13,8 @@ ASSETS = BASE / "assets"
 MODEL_PATH = BASE / "models" / "model_depresi_student_best.joblib"
 SLEEP = ["Less than 5 hours", "5-6 hours", "7-8 hours", "More than 8 hours"]
 
-st.set_page_config(page_title="Mindx", page_icon="assets/Logo.png", layout="wide")
-
+from PIL import Image
+st.set_page_config(page_title="MindX", page_icon=Image.open(ASSETS / "Logo.png"), layout="wide")
 
 def html(text):
     st.markdown(text, unsafe_allow_html=True)
