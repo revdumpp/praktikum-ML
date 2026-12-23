@@ -1,6 +1,6 @@
 # praktikum-ML
 
-[![DbScan](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)](https://dbscan-diabetes.streamlit.app/) [![Branch](https://img.shields.io/badge/branch-main-blue)](https://github.com/revdumpp/praktikum-ML/tree/main)
+[![Streamlit_Web_App](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit&logoColor=white)](https://dbscan-diabetes.streamlit.app/) [![Branch](https://img.shields.io/badge/branch-main-blue)](https://github.com/revdumpp/praktikum-ML/tree/main)
 
 Repositori dokumentasi praktikum Mata Kuliah **Machine Learning** (branch `main`), berisi *notebook* Google Colab, modul/laporan PDF, serta ringkasan materi dari **Bab-01** hingga **Bab-13** dan **Mini-Project** berbasis web.
 
