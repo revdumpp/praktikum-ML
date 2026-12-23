@@ -107,10 +107,6 @@
   font-weight: 700;
 }
 
-.stApp .mx-nav {
-  margin-bottom: 20px !important;
-}
-
 /* ========== Hero ========== */
 .mc-hero {
   background: linear-gradient(135deg, #f4fbfc, #e4f4f6);
@@ -326,4 +322,9 @@
     text-align: left;
     white-space: normal;
   }
+}
+
+/* Jarak navbar ke hero */
+.stApp .mc-hero {
+  margin-top: 20px !important;
 }
