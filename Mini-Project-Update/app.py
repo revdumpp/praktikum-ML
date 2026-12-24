@@ -264,7 +264,7 @@ html("""
   <div class="mc-footer-right">
     <div class="mc-footer-author">Muhammad Revolvere Rey Autarchy</div>
     <div class="mc-footer-nim">202343500166</div>
-    <div class="mc-footer-copy">© 2026 MINDX Project</div>
+    <div class="mc-footer-copy">© 2026 MindX Project</div>
   </div>
 </div>
 """)
