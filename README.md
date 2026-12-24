@@ -22,7 +22,7 @@ Repositori dokumentasi praktikum Mata Kuliah **Machine Learning** (branch `main`
 | [Bab-12](./Bab-12) | Neural Network (MLP) dengan Keras |
 | [Bab-13](./Bab-13) | CNN & Transfer Learning (MobileNetV2) |
 | [Mini-Project](./Mini-Project) | Prediksi Diabetes (ML + Laporan PDF + [Streamlit App](https://dbscan-diabetes.streamlit.app/)) |
-| [Mini-Project-Update](./Mini-Project-Update) | MindX: Prediksi Depresi (ML + Laporan PDF + [Streamlit App](https://mindx-depresi.streamlit.app/)) |
+| [Mini-Project-Update](./Mini-Project-Update) | Prediksi Depresi (ML + Laporan PDF + [Streamlit App](https://mindx-depresi.streamlit.app/)) |
 
 ## Catatan Penggunaan
 
