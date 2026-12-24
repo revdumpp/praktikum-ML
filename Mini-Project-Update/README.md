@@ -1,7 +1,7 @@
 # Bab 14: Mini Project end-to-end: Komparasi Model, Tuning, dan Deployment
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/revdumpp/praktikum-ML/blob/main/Mini-Project-Update/notebooks/eksperimenDepresi.ipynb)
-[![Laporan PDF](https://img.shields.io/badge/Laporan-PDF-red?logo=adobeacrobatreader&logoColor=white)](Laporan%20Mini%20Project.pdf)
+[![Laporan PDF](https://img.shields.io/badge/Laporan-PDF-red?logo=adobeacrobatreader&logoColor=white)](Laporan%20Mini%20Project%20Update.pdf)
 [![Web App](https://img.shields.io/badge/Web%20App-MindX-2ea44f?logo=streamlit&logoColor=white)](https://mindx-depresi.streamlit.app/)
 
 ## Deskripsi
